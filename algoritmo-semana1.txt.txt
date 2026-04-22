@@ -1,0 +1,6 @@
+1:verificar la fuente
+2:confirmar con varias fuentes 
+3:revisar la fecha 
+4:analizar detalladamente 
+5:citar la fuente 
+6:asegurar y pensar antes de compartir  
