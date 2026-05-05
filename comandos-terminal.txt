@@ -1,0 +1,6 @@
+crear carpeta: mkdir semana2 
+entrar a la carpeta: cd semana2
+
+git add . 
+git commit -m "semana2"
+git push 
