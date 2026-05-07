@@ -1,0 +1,8 @@
+Repositorio: los repositorios son espacios digitales donde se guardan proyectos, almacenan archivos para 
+dar segimiento a los cambios y facilita la colaboracion con otras personas 
+
+Commit: un commit se utiliza para realizar cambios en un repositorio, esto es usado para modificar archivos, 
+corregir errores o mejorar funciones 
+
+Push: se usa para cargar contenido del repositorio local a un repositorio remoto. El envío es la forma de 
+transferir confirmaciones desde tu repositorio local a un repositorio remoto.

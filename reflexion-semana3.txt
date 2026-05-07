@@ -1,0 +1,8 @@
+en los proyectos de software, mantener un registro de cambios es importante para entender como evoluciona 
+un codigo con el tiempo. las erramientas como git ermitpen guardar cada modificacion, esto deja identificar
+quien realizo un cambio, cuando se hizo y cual fue el proposito dentro del proyecto.
+tambien ayuda a recuperar verciones anteriores si aparece un error o una actualizacion genera errores.
+grasias a este control, los equipos pueden experimentar con nuevas funciones sin poner en riesgo la version 
+estable. ademas permite que varias personas trabajen en el mismo codigo de forma organizada 
+en proyectos grandes, tener control en el trabajo reduce errores errores y mejora la calidad del codigo
+final.
